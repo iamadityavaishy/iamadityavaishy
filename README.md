@@ -4,6 +4,10 @@
 
 *Business Associate at KPMG | M.Tech (IT), IIIT Allahabad | B.Tech (ECE), IIIT Bhopal*
 
+🟢 **Open to Market Intelligence / Strategy Research roles**
+
+[LinkedIn](LINKEDIN_URL) · [Email](mailto:EMAIL_ADDRESS) · [Résumé](RESUME_URL)
+
 ---
 
 ### About Me
